@@ -30,8 +30,7 @@ export default function Footer({ settings, categories }: { settings: StoreSettin
         </div>
       </div>
       <div className="border-t border-white/10 py-5 text-center text-xs text-petal-200/70">© {new Date().getFullYear()} {settings.storeName}. All rights reserved.</div>
-    <p className="mt-1">
-                Designed and Developed by{" "}
+      <div className="border-t border-white/10 py-5 text-center text-xs text-petal-200/70"> Designed and Developed by{" "}
                 <a 
                   href="https://daniel-doonen.onrender.com/" 
                   target="_blank" 
@@ -41,7 +40,7 @@ export default function Footer({ settings, categories }: { settings: StoreSettin
                 >
                   Neo-Tech
                 </a>
-    </p>
+      </div>
     </footer>
   );
 }
